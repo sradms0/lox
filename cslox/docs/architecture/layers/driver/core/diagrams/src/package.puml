@@ -1,0 +1,13 @@
+@startuml
+    !theme rose-pine
+
+    namespace Lox.Driver.Core.Execution {
+        class Executor
+        class PromptRunner
+        class SourceRunner
+    }
+
+    namespace Lox.Driver.Core.IO {
+        class ExitHandler
+    }
+@enduml

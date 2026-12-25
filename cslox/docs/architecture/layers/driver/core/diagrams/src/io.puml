@@ -1,0 +1,11 @@
+@startuml
+    !theme rose-pine
+
+    !include ../../../abstractions/diagrams/src/io-contracts.puml
+
+    class ExitHandler {
+        <<Create>> + exitHandler(int): ExitHandler
+    }
+
+    ExitHandler ..|> IExitHandler
+@enduml

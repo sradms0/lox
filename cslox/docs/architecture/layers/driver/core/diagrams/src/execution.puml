@@ -1,0 +1,30 @@
+@startuml
+    !theme rose-pine
+    skinparam linetype ortho
+
+    !include ../../../abstractions/diagrams/src/execution-contracts.puml
+    !include ../../../abstractions/diagrams/src/io-contracts.puml
+
+    class Executor {
+        - exitHandler: IExitHandler
+        - promptRunner: IPromptRunner
+        - sourcetRunner: ISourceRunner
+        <<Create>> + executor(IExitHandler, IPromptRunner, ISourceRunner): Executor
+    }
+
+    class PromptRunner {
+        <<Create>> + promptRunner(void): PromptRunner
+    } 
+
+    class SourceRunner {
+        <<Create>> + sourceRunner (void): SourceRunner
+    }
+
+    Executor ..|> IExecutor
+    Executor o-- IExitHandler
+    Executor o-- IPromptRunner
+    Executor o-- ISourceRunner
+
+    PromptRunner ..|> IPromptRunner
+    SourceRunner ..|> ISourceRunner
+@enduml
