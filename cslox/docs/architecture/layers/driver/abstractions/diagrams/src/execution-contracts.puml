@@ -1,0 +1,16 @@
+@startuml
+    !theme rose-pine
+    skinparam linetype ortho
+
+    interface IExecutor {
+        execute(String[]): void
+    }
+    
+    interface IPromptRunner {
+        run(void): void
+    }
+
+    interface ISourceRunner {
+        run(String): void
+    }
+@enduml

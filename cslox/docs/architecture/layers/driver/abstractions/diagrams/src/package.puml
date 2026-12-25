@@ -1,0 +1,16 @@
+@startuml
+    !theme rose-pine
+    left to right direction
+    set separator none
+    hide members
+
+    namespace Lox.Driver.Abstractions.Execution {
+        interface IExecutor
+        interface IPromptRunner
+        interface ISourceRunner
+    }
+
+    namespace Lox.Driver.Abstractions.IO {
+        interface IExitHandler
+    }
+@enduml

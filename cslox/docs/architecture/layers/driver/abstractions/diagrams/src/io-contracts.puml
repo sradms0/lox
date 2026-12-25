@@ -1,0 +1,8 @@
+@startuml
+    !theme rose-pine
+    skinparam linetype ortho
+
+    interface IExitHandler {
+        exit(int): void
+    }
+@enduml
