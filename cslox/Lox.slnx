@@ -1,2 +1,9 @@
 <Solution>
+  <Folder Name="/Driver/"/>
+  <Folder Name="/Driver/Abstractions/">
+    <Project Path="src/Driver/Abstractions/Lox.Driver.Abstractions.csproj" />
+  </Folder>
+  <Folder Name="/Driver/Core/">
+    <Project Path="src/Driver/Core/Lox.Driver.Core.csproj" />
+  </Folder>
 </Solution>
