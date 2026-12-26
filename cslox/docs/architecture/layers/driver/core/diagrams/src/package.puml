@@ -1,5 +1,7 @@
 @startuml
     !theme rose-pine
+    left to right direction
+    hide members
 
     namespace Lox.Driver.Core.Execution {
         class Executor
