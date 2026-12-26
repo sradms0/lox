@@ -6,4 +6,13 @@
   <Folder Name="/Driver/Core/">
     <Project Path="src/Driver/Core/Lox.Driver.Core.csproj" />
   </Folder>
+
+  <Folder Name="/Tests/"/>
+  <Folder Name="/Tests/Common/">
+      <Project Path="tests/Common/Lox.Tests.Common.csproj" />
+  </Folder>
+  <Folder Name="/Tests/Integration/"/>
+  <Folder Name="/Tests/Integration/Core/">
+      <Project Path="tests/Integration/Core/Lox.Tests.Integration.Core.csproj" />
+  </Folder>
 </Solution>
