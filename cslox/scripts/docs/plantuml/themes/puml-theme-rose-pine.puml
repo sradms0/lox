@@ -1,0 +1,90 @@
+---
+name: rose-pine
+display_name: Rose Pine
+description: All natural pine, faux fur and a bit of soho vibes. Dark variant.
+source: https://rosepinetheme.com
+---
+
+'' ---------------------------------------------------------------------------
+'' Palette - Rose Pine (main). Swap this block for Moon or Dawn; nothing below
+'' references a literal colour, so a variant is a palette-only change.
+'' ---------------------------------------------------------------------------
+!$THEME     = "rose-pine"
+!$BASE      = "#191724"
+!$SURFACE   = "#1f1d2e"
+!$OVERLAY   = "#26233a"
+!$MUTED     = "#6e6a86"
+!$SUBTLE    = "#908caa"
+!$TEXT      = "#e0def4"
+!$LOVE      = "#eb6f92"
+!$GOLD      = "#f6c177"
+!$ROSE      = "#ebbcba"
+!$PINE      = "#31748f"
+!$FOAM      = "#9ccfd8"
+!$IRIS      = "#c4a7e7"
+!$HIGHLIGHT = "#403d52"
+
+'' Tells PlantUML the canvas is dark, so anything not styled below still picks
+'' sane defaults instead of assuming white.
+!assume transparent dark
+
+'' Depth tiering below: canvas (BASE) -> namespace (SURFACE) -> class (OVERLAY).
+''
+'' Type spots are the only saturated colour in the theme: dark glyph on a light
+'' disc, because the reverse is illegible at the ~14px the disc renders at.
+'' Note "BackGroundColor" with a capital G - spelled that way ONLY in the spot
+'' selectors, and the wrong casing fails silently rather than erroring.
+''
+'' Nothing is commented inside the <style> block below on purpose: the style
+'' parser is stricter than the preprocessor and some versions reject comments
+'' there. Keep annotations out here.
+
+<style>
+    root {
+        BackgroundColor $BASE
+        FontColor $TEXT
+        LineColor $SUBTLE
+    }
+    classDiagram {
+        class {
+            BackgroundColor $OVERLAY
+            FontColor $TEXT
+            LineColor $HIGHLIGHT
+        }
+        package {
+            BackgroundColor $SURFACE
+            FontColor $SUBTLE
+            LineColor $HIGHLIGHT
+        }
+        arrow {
+            FontColor $SUBTLE
+            LineColor $SUBTLE
+        }
+    }
+    spotInterface {
+        BackGroundColor $FOAM
+        FontColor $BASE
+        LineColor $FOAM
+    }
+    spotClass {
+        BackGroundColor $IRIS
+        FontColor $BASE
+        LineColor $IRIS
+    }
+    spotAbstractClass {
+        BackGroundColor $GOLD
+        FontColor $BASE
+        LineColor $GOLD
+    }
+    spotEnum {
+        BackGroundColor $ROSE
+        FontColor $BASE
+        LineColor $ROSE
+    }
+</style>
+
+'' root FontColor above does not reach the template-parameter box (the dashed
+'' rectangle carrying the template parameters); this is what colours it.
+skinparam defaultFontColor $TEXT
+skinparam shadowing false
+skinparam classAttributeIconSize 0

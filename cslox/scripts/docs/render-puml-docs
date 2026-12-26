@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+
+shopt -s globstar
+
+SCRIPT_DIR=$(dirname "$(realpath "$0")")
+DOCS_DIR=$(realpath "$SCRIPT_DIR/../../docs")
+
+for diagram_dir in "$DOCS_DIR"/**/diagrams; do
+    diagram_dir=${diagram_dir%/}
+    src_dir="${diagram_dir}/src"
+    rendered_dir="$diagram_dir/rendered"
+
+    /usr/bin/java \
+      -Dplantuml.include.path="$SCRIPT_DIR/plantuml/themes" \
+      -jar /usr/share/java/plantuml/plantuml.jar \
+      "$src_dir/*.puml" -o "$rendered_dir"
+done
