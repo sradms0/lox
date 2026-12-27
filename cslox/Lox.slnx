@@ -15,4 +15,7 @@
   <Folder Name="/Tests/Integration/Core/">
       <Project Path="tests/Integration/Core/Lox.Tests.Integration.Core.csproj" />
   </Folder>
+  <Folder Name="/Tests/Integration/ExitHandlerExecutable/">
+      <Project Path="tests/Integration/ExitHandlerExecutable/Lox.Tests.Integration.ExitHandlerExecutable.csproj" />
+  </Folder>
 </Solution>
