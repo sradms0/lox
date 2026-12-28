@@ -10,6 +10,7 @@
     }
 
     namespace Lox.Driver.Abstractions.IO {
+        interface IInput
         interface IExitHandler
     }
 @enduml

@@ -10,6 +10,7 @@
     }
 
     namespace Lox.Driver.Core.IO {
+        class Input
         class ExitHandler
     }
 @enduml

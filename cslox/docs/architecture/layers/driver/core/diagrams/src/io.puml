@@ -3,9 +3,18 @@
 
     !include ../../../abstractions/diagrams/src/io-contracts.puml
 
+    class TextReader
+    class Input {
+        - textReader: TextReader
+        <<Create>> + input(TextReader): Input
+    }
+
     class ExitHandler {
         <<Create>> + exitHandler(int): ExitHandler
     }
+
+    Input ..|> IInput
+    TextReader ..o Input
 
     ExitHandler ..|> IExitHandler
 @enduml

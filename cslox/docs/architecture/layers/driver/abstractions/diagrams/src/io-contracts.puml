@@ -2,6 +2,10 @@
     !theme rose-pine
     skinparam linetype ortho
 
+    interface IInput {
+        readLine(void): void
+    }
+
     interface IExitHandler {
         exit(int): void
     }
