@@ -3,7 +3,7 @@
     skinparam linetype ortho
 
     interface IInput {
-        readLine(void): void
+        readLine(void): String
     }
 
     interface IExitHandler {
