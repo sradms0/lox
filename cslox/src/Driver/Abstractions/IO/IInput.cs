@@ -9,5 +9,5 @@ public interface IInput
     /// Reads a line of text.
     /// </summary>
     /// <returns>The line to read.</returns>
-    string ReadLine();
+    string? ReadLine();
 }
