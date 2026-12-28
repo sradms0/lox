@@ -3,7 +3,7 @@ using AwesomeAssertions;
 using Lox.Driver.Core.IO;
 using NUnit.Framework;
 
-namespace Lox.Tests.Integration.Core.IO;
+namespace Lox.Tests.Integration.Driver.Core.IO;
 
 /// <summary>
 /// <see cref="ExitHandler"/>  ntegration tests.

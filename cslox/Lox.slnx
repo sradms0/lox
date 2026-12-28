@@ -12,8 +12,9 @@
       <Project Path="tests/Common/Lox.Tests.Common.csproj" />
   </Folder>
   <Folder Name="/Tests/Integration/"/>
-  <Folder Name="/Tests/Integration/Core/">
-      <Project Path="tests/Integration/Core/Lox.Tests.Integration.Core.csproj" />
+  <Folder Name="/Tests/Integration/Driver/"/>
+  <Folder Name="/Tests/Integration/Driver/Core/">
+      <Project Path="tests/Integration/Driver/Core/Lox.Tests.Integration.Driver.Core.csproj" />
   </Folder>
   <Folder Name="/Tests/Integration/ExitHandlerExecutable/">
       <Project Path="tests/Integration/ExitHandlerExecutable/Lox.Tests.Integration.ExitHandlerExecutable.csproj" />

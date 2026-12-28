@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using AutoFixture;
 
 namespace Lox.Tests.Common;

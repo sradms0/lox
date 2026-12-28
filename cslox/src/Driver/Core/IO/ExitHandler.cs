@@ -1,3 +1,4 @@
+using System;
 using Lox.Driver.Abstractions.IO;
 
 namespace Lox.Driver.Core.IO;
