@@ -7,6 +7,11 @@
     <Project Path="src/Driver/Core/Lox.Driver.Core.csproj" />
   </Folder>
 
+  <Folder Name="/Frontend/"/>
+  <Folder Name="/Frontend/Abstractions/">
+    <Project Path="src/Frontend/Abstractions/Lox.Frontend.Abstractions.csproj" />
+  </Folder>
+
   <Folder Name="/Tests/"/>
   <Folder Name="/Tests/Common/">
       <Project Path="tests/Common/Lox.Tests.Common.csproj" />
