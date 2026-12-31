@@ -13,7 +13,7 @@
     }
 
     class PromptRunner {
-        <<Create>> + promptRunner(void): PromptRunner
+        <<Create>> + promptRunner(IInput, ISourceRunner): PromptRunner
     } 
 
     class SourceRunner {
@@ -26,6 +26,8 @@
     Executor o-- ISourceRunner
 
     PromptRunner ..|> IPromptRunner
-    PromptRunner o..IInput
+    PromptRunner o-- IInput
+    PromptRunner o-- ISourceRunner
+
     SourceRunner ..|> ISourceRunner
 @enduml
