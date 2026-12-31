@@ -1,0 +1,14 @@
+@startuml
+    !theme rose-pine
+    left to right direction
+    hide members
+
+    namespace Lox.Frontend.Abstractions.Lexing {
+        interface ILexer
+    }
+
+    namespace Lox.Frontend.Abstractions.Syntax {
+        class Token
+    }
+
+@enduml

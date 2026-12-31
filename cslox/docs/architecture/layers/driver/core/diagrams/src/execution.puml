@@ -4,6 +4,9 @@
 
     !include ../../../abstractions/diagrams/src/execution-contracts.puml
     !include ../../../abstractions/diagrams/src/io-contracts.puml
+    !include ../../../../frontend/abstractions/diagrams/src/lexing-contracts.puml
+
+    @enduml
 
     class Executor {
         - exitHandler: IExitHandler
@@ -17,7 +20,7 @@
     } 
 
     class SourceRunner {
-        <<Create>> + sourceRunner (void): SourceRunner
+        <<Create>> + sourceRunner(ILexer): SourceRunner
     }
 
     Executor ..|> IExecutor
@@ -30,4 +33,5 @@
     PromptRunner o-- ISourceRunner
 
     SourceRunner ..|> ISourceRunner
+    SourceRunner o-- ILexer
 @enduml

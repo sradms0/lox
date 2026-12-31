@@ -1,0 +1,9 @@
+@startuml
+    !theme rose-pine
+    skinparam linetype ortho
+
+    interface ILexer {
+        readTokens(String): IEnumerable<Token>
+    }
+
+@enduml

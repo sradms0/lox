@@ -1,0 +1,7 @@
+@startuml
+    !theme rose-pine
+    skinparam linetype ortho
+
+    class Token
+
+@enduml
