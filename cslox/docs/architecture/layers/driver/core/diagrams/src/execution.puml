@@ -26,5 +26,6 @@
     Executor o-- ISourceRunner
 
     PromptRunner ..|> IPromptRunner
+    PromptRunner o..IInput
     SourceRunner ..|> ISourceRunner
 @enduml
