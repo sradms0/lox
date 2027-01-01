@@ -5,9 +5,20 @@ using Lox.Frontend.Abstractions.Lexing;
 namespace Lox.Driver.Core.Execution;
 
 /// <inheritdoc/>
-#pragma warning disable
+/// <summary>
+/// The <see cref="SourceRunner"/> constructor
+/// </summary>
+/// <param name="lexer">The <see cref="ILexer"/> implementation used for source-code scanning.</param>
 public class SourceRunner(ILexer lexer) : ISourceRunner
 {
+    private readonly ILexer _lexer = lexer ?? throw new ArgumentNullException(nameof(lexer));
+
     /// <inheritdoc/>
-    public void Run(string source) => throw new NotImplementedException();
+    public void Run(string source)
+    {
+        foreach (var tokenRead in _lexer.ReadTokens(source))
+        {
+            Console.WriteLine(tokenRead);
+        }
+    }
 }
