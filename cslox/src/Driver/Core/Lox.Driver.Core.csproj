@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Abstractions\Lox.Driver.Abstractions.csproj" />
+    <ProjectReference Include="..\..\Frontend\Abstractions\Lox.Frontend.Abstractions.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
